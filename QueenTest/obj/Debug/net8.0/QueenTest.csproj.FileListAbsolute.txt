@@ -1,0 +1,14 @@
+C:\Users\User\source\repos\QueenTest\QueenTest\bin\Debug\net8.0\QueenTest.exe
+C:\Users\User\source\repos\QueenTest\QueenTest\bin\Debug\net8.0\QueenTest.deps.json
+C:\Users\User\source\repos\QueenTest\QueenTest\bin\Debug\net8.0\QueenTest.runtimeconfig.json
+C:\Users\User\source\repos\QueenTest\QueenTest\bin\Debug\net8.0\QueenTest.dll
+C:\Users\User\source\repos\QueenTest\QueenTest\bin\Debug\net8.0\QueenTest.pdb
+C:\Users\User\source\repos\QueenTest\QueenTest\obj\Debug\net8.0\QueenTest.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\source\repos\QueenTest\QueenTest\obj\Debug\net8.0\QueenTest.AssemblyInfoInputs.cache
+C:\Users\User\source\repos\QueenTest\QueenTest\obj\Debug\net8.0\QueenTest.AssemblyInfo.cs
+C:\Users\User\source\repos\QueenTest\QueenTest\obj\Debug\net8.0\QueenTest.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\QueenTest\QueenTest\obj\Debug\net8.0\QueenTest.dll
+C:\Users\User\source\repos\QueenTest\QueenTest\obj\Debug\net8.0\refint\QueenTest.dll
+C:\Users\User\source\repos\QueenTest\QueenTest\obj\Debug\net8.0\QueenTest.pdb
+C:\Users\User\source\repos\QueenTest\QueenTest\obj\Debug\net8.0\QueenTest.genruntimeconfig.cache
+C:\Users\User\source\repos\QueenTest\QueenTest\obj\Debug\net8.0\ref\QueenTest.dll
